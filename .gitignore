@@ -1,0 +1,31 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Environment and secrets
+.env
+*.local
+
+# Database and exports (keep dir, ignore generated files)
+data/*.db
+data/*.sqlite3
+data/exports/*.xlsx
+data/exports/*.csv
+!data/.gitkeep
+!data/exports/.gitkeep
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo

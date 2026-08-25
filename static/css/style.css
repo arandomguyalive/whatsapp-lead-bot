@@ -1,0 +1,125 @@
+/* WhatsApp Web Simulator & CRM Stylesheet */
+
+/* WhatsApp Chat Wallpaper with soft subtle overlay */
+#chat-messages-container {
+    background-color: #efeae2;
+    background-image: radial-gradient(#d1d7db 0.75px, transparent 0.75px), radial-gradient(#d1d7db 0.75px, #efeae2 0.75px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* No scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Message Bubble Styles */
+.msg-bubble-in {
+    background-color: #ffffff;
+    color: #111b21;
+    border-radius: 0px 8px 8px 8px;
+    box-shadow: 0 1px 0.5px rgba(11,20,26,.13);
+    max-width: 82%;
+    align-self: flex-start;
+    position: relative;
+}
+
+.msg-bubble-out {
+    background-color: #d9fdd3;
+    color: #111b21;
+    border-radius: 8px 0px 8px 8px;
+    box-shadow: 0 1px 0.5px rgba(11,20,26,.13);
+    max-width: 82%;
+    align-self: flex-end;
+    position: relative;
+}
+
+/* Typing Dots Animation */
+.typing-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 6px 12px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 1px 0.5px rgba(11,20,26,.13);
+    align-self: flex-start;
+}
+
+.typing-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #8696a0;
+    border-radius: 50%;
+    animation: typingBounce 1.3s infinite ease-in-out;
+}
+
+.typing-dot:nth-child(1) { animation-delay: 0s; }
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typingBounce {
+    0%, 60%, 100% { transform: translateY(0); }
+    30% { transform: translateY(-4px); }
+}
+
+/* Quick Reply Button Styling */
+.quick-reply-chip {
+    background-color: #ffffff;
+    color: #00a884;
+    border: 1px solid #e9edef;
+    border-radius: 16px;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+    transition: all 0.15s ease-in-out;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.quick-reply-chip:hover {
+    background-color: #00a884;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+}
+
+.quick-reply-chip:active {
+    transform: translateY(0);
+}
+
+/* Persona active border */
+.persona-btn.active {
+    border-color: #10b981 !important;
+    background-color: rgba(6, 78, 59, 0.4) !important;
+}
+
+/* Tab active button */
+.tab-btn.active {
+    background-color: #059669 !important;
+    color: #ffffff !important;
+}
